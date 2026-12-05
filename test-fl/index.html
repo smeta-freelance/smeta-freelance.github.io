@@ -23,6 +23,11 @@
 #sf-test table{border-collapse:collapse;width:100%;font-size:15px;margin-top:10px}#sf-test td{padding:8px 8px;border-bottom:1px solid #ece6d6;vertical-align:top}
 #sf-test td:nth-child(2){white-space:nowrap}
 @media(max-width:600px){#sf-test td{display:block;border:0;padding:2px 0}#sf-test tr{display:block;padding:8px 0;border-bottom:1px solid #ece6d6}#sf-test td:first-child{font-weight:700}}
+#sf-test .sf-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+#sf-test .sf-a{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:14px 24px;border-radius:14px;font:700 18px "Golos Text",sans-serif;text-decoration:none}
+#sf-test .sf-a1{background:#14a05a;color:#fff}#sf-test .sf-a1:hover{background:#0f8549}
+#sf-test .sf-a2{background:#fff;color:#0231b9;border:2px solid #0231b9}
+@media(max-width:600px){#sf-test .sf-a{width:100%}}
 </style>
 <div class="sf-top"><img src="logo.png" alt="Академия Сметного Дела"></div>
 <p class="sf-eye">Курс «Сметчик-фрилансер»</p>
@@ -40,7 +45,7 @@ document.getElementById('sf-go').addEventListener('click',function(){var r=per()
  var main=p[0]<4?'Сначала закройте профессиональную базу: в блоке 1 отмечено '+p[0]+' из 6. Начните с обучения в Академии.':s[2];
  var rows=B.map(function(b,i){var ok=p[i]>=b[2];return '<tr><td>'+(i+1)+'. '+b[0]+'</td><td>'+p[i]+' из '+b[3].length+'</td><td class="'+(ok?'ok':'gr')+'">'+(ok?'✓ сильная сторона':'зона роста → '+b[4])+'</td></tr>'}).join('');
  var mot=p[6]<3?'<p>Фриланс не подходит только в одном случае — если вы его не хотите. Проверьте, чего хотите именно вы.</p>':'';
- var el=document.getElementById('sf-res');el.innerHTML='<h3>'+t+' из 42</h3><p><b>'+main+'</b></p>'+mot+'<table>'+rows+'</table><p style="margin-top:10px">Запишите для себя: 3 сильные стороны, 3 зоны роста и что вы сделаете в ближайшие 3 месяца.</p>';el.style.display='block';el.scrollIntoView({behavior:'smooth',block:'start'})});
+ var el=document.getElementById('sf-res');el.innerHTML='<h3>'+t+' из 42</h3><p><b>'+main+'</b></p>'+mot+'<table>'+rows+'</table><p style="margin-top:10px">Запишите для себя: 3 сильные стороны, 3 зоны роста и что вы сделаете в ближайшие 3 месяца.</p><div class="sf-cta"><a class="sf-a sf-a1" href="https://academia-bti.ru/sf2027#zayavka" target="_blank" rel="noopener">Оставить заявку на курс</a><a class="sf-a sf-a2" href="https://academia-bti.ru/sf2027" target="_blank" rel="noopener">Перейти на страницу курса</a></div>';el.style.display='block';el.scrollIntoView({behavior:'smooth',block:'start'})});
 })();
 </script>
 </div></body></html>
